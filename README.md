@@ -8,4 +8,13 @@ Tecnologías como la Inteligencia Artificial, el Internet de las Cosas, el anál
 
 Además, el ingeniero debe considerar aspectos de seguridad informática, privacidad de los datos y sostenibilidad tecnológica.
 
-En la Cuba digital, el ingeniero informático es un actor clave para impulsar la innovación y el desarrollo socialista de 
+En la Cuba digital, el ingeniero informático es un actor clave para impulsar la innovación y el desarrollo social del país.## Tecnologías estudiadas
+
+- Internet de las Cosas (IoT)
+- Inteligencia Artificial (IA)
+- Machine Learning
+- Big Data
+- Computación en la nube
+- Git y GitHub
+- - Transformación digital segura
+- 
